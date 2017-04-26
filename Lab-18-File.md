@@ -1,5 +1,5 @@
 Welcome to the Lab-18-Bulldogs wiki!
-This is the code to the Lab 18 PHP file 
+This is the code to the Lab 18 PHP file. Ok nvm this came out looking how I didn't want it to... Sorry I sent the email with the attachment 
 
 <!-- Retrieving Catalog Data-->
 <?php
